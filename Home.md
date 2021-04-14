@@ -1,5 +1,3 @@
-The Wiki will be updated soon!
-
 # Scrape Options
 Scrape options are highlighted in yellow
 
